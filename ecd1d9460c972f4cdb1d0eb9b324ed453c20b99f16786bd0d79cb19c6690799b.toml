@@ -1,0 +1,43 @@
+ticket = "KeyGenPackage"
+goal = "Replace genkey.sh with one Python class that makes a user's ssh keys, reuses atCGS's identity derivation byte for byte (C1-C6), keeps keys in an atCGS-compatible store, and enforces S1-S9."
+action = "Re-quote of the ticket on 2026-12-01 after the same-day fixes of the first quote (74/100, record ef931c14, left untouched): store levels 0-4 as atCGS, fixtures from atCGS and genkey 0.4.3, live /proc S6 test, stolen-store answer, macOS CI evidence. Implementation itself still had no orchestrator."
+recorded_at = "2026-12-01T14:37:07.729382+00:00"
+state_before = ""
+state_after = "state(616a858747165704fc9c9c8b0c7b4060229144f86e0af64078b7f0c28e40fb84)"
+contract = "96ab29ae5d1e49e5fc074842d6133e82d56e44d4afb93f653f0d19713914e8cf"
+repos_written = []
+pushed = false
+pushed_reason = ""
+
+[worker]
+role = "Dev"
+vendor = "Anthropic"
+model = "unknown"
+
+[orchestrator]
+role = "Orchestration"
+vendor = "Anthropic"
+model = "claude-opus-5-5"
+
+[conformity]
+explanation = "83/100 = spec 29/33, gating 24/33, quality 30/34. Second quote of KeyGenPackage, 2026-12-01, after fixes; supersedes the 74/100 quote for the current state, which stays as the record of the state before the fixes. Remaining defects: A1 Windows, A3 short common list, A8 place mismatch with atCGS, no orchestrator at the time, old commit messages: history cannot change and the others are accepted or owner decisions."
+
+[conformity.spec_respect]
+score = 29.0
+basis = "measured"
+reasoning = "Interop now measured both ways with atCGS 1.13.2-alpha code at levels 0, 1 and 3, stolen-store question answered with figures, S4 confirmed on macOS CI; still: S3 short list (A3), no Windows (A1), atCGS does not import sshKeyGen yet, and since 1.0.0 the two tools use different file places until atCGS renames (A8, owner's choice)."
+
+[conformity.gating]
+score = 24.0
+basis = "asserted"
+reasoning = "No agent credit in history; planning now private; but the ticket lived in the public repository until 2026-12-01 and that history stays."
+
+[conformity.quality]
+score = 30.0
+basis = "measured"
+reasoning = "Lint clean, 102 tests pass, committed fixtures from both tools, live argv and environ test, macOS CI 94 passed none skipped; still Windows untested, old commit messages not in form, no independent review at implementation time."
+
+[checks]
+lint_passed = true
+tests_passed = true
+status_errors = 0

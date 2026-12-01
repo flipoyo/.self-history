@@ -1,0 +1,43 @@
+ticket = "KeyGenPackage"
+goal = "Replace genkey.sh with one Python class (KeyGen, then package gk) that makes a user's ssh keys, reuses atCGS's identity derivation byte for byte (C1-C6), keeps keys in an atCGS-compatible GLYPH, and enforces S1-S9."
+action = "Quoted after the fact on 2026-12-01; no orchestrator at implementation time (gk 0.2.0 on 2026-11-05, 0.3.0 on 2026-11-27, later 0.4.x on main). Quote made on today's tree (src/sshKeyGen, tests): code and tests read, lint and 94 tests run, CI history checked."
+recorded_at = "2026-12-01T13:38:20.367455+00:00"
+state_before = ""
+state_after = "state(616a858747165704fc9c9c8b0c7b4060229144f86e0af64078b7f0c28e40fb84)"
+contract = "96ab29ae5d1e49e5fc074842d6133e82d56e44d4afb93f653f0d19713914e8cf"
+repos_written = []
+pushed = false
+pushed_reason = ""
+
+[worker]
+role = "Dev"
+vendor = "Anthropic"
+model = "unknown"
+
+[orchestrator]
+role = "Orchestration"
+vendor = "Anthropic"
+model = "claude-opus-5-5"
+
+[conformity]
+explanation = "74/100 = spec 25/33, gating 22/33, quality 27/34. Quoted after the fact on 2026-12-01 by an orchestrator that did not write the work; no orchestrator at implementation time. Worker model unknown: no commit or record names it; README lists the models used on the project as a whole."
+
+[conformity.spec_respect]
+score = 25.0
+basis = "asserted"
+reasoning = "WP-K1 to K10 delivered and C1-C6, S1-S9 each have a test or check; minus S3 short common list instead of 10000, CI on 2 of 3 platforms (no Windows), atCGS GLYPH interop asserted with no test here, no PR answering the stolen-GLYPH question, pair rule skipped."
+
+[conformity.gating]
+score = 22.0
+basis = "asserted"
+reasoning = "No co-author or generated-with trailer in history and the agent named only in README; but the planning ticket, with its status and deviations, lived in the public repository until 2026-12-01."
+
+[conformity.quality]
+score = 27.0
+basis = "measured"
+reasoning = "Lint clean, 94 tests pass in an isolated HOME and agent, CI green on Linux and macOS; minus argv secret test is structural only, Windows untested, implementation commit messages not in the required form, no independent review at the time."
+
+[checks]
+lint_passed = true
+tests_passed = true
+status_errors = 0

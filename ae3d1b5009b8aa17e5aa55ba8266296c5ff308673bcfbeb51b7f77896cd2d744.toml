@@ -1,0 +1,43 @@
+ticket = "ProjectNaming"
+goal = "Owner's direct requests of 2026-12-01: gk becomes sshKeyGen and genkey; GLYPH becomes UniversalKey at ~/.cgs/.ukey with frozen bytes; public tickets moved to the private .dev mount; agentic mounts adapted; KeyGenPackage defects fixed."
+action = "Supersedes the ProjectNaming record 61ac9fdd (87/100), written before the ukey place, the level interop and the KeyGenPackage fixes. Final state quoted in five rounds; released as 1.0.0, kept by the owner's dated exception; CHANGELOG 1.0.0 covers all of it."
+recorded_at = "2026-12-01T14:37:08.087030+00:00"
+state_before = ""
+state_after = "state(616a858747165704fc9c9c8b0c7b4060229144f86e0af64078b7f0c28e40fb84)"
+contract = "96ab29ae5d1e49e5fc074842d6133e82d56e44d4afb93f653f0d19713914e8cf"
+repos_written = []
+pushed = false
+pushed_reason = ""
+
+[worker]
+role = "Dev"
+vendor = "Anthropic"
+model = "claude-opus-5-5"
+
+[orchestrator]
+role = "Orchestration"
+vendor = "Anthropic"
+model = "claude-opus-5-5"
+
+[conformity]
+explanation = "89/100 = spec 29/33, gating 30/33, quality 30/34. Supersedes record 61ac9fdd. Worker and orchestrator are the same model family; independence is only the pair rule's minimum."
+
+[conformity.spec_respect]
+score = 29.0
+basis = "asserted"
+reasoning = "Final tree matches AdditionalSpecs 1-5, digest, steps and the owner's exception; minus five quote rounds with blocking defects: GK env var, specs naming GlyphError, a dropped ticket left open, a hook titled GK, a release note leaving the store folder outside S5."
+
+[conformity.gating]
+score = 30.0
+basis = "asserted"
+reasoning = "Planning private, no agent credit in public files or the commit message, records private; minus permission lines reaching the public .claude/settings.json three times through approvals, reverted each time."
+
+[conformity.quality]
+score = 30.0
+basis = "measured"
+reasoning = "Lint clean, 102 tests, interop measured with atCGS code both ways, fixtures, S5 folder test; minus defects found only on quote, and an upgrader who skips the move gets a second store with no hint (owner's choice)."
+
+[checks]
+lint_passed = true
+tests_passed = true
+status_errors = 0

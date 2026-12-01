@@ -1,0 +1,43 @@
+ticket = "ProjectNaming"
+goal = "Owner's direct requests of 2026-12-01: package and distribution gk become sshKeyGen, command genkey; GLYPH renamed UniversalKey with on-disk names frozen; public tickets moved to the private .dev mount; agentic mounts adapted for sshKeyGen."
+action = "Renamed package, command, errors, methods, constants and env var; kept gk/passphrase/v1 and the atCGS on-disk names; rewrote specs, digest, dev and versioning fill-ins and bump_version.py; archived KeyGenPackage and dropped UniversalKey. Orchestrator quoted three rounds, bumped 0.4.3 to 1.0.0 (owner's MAJOR), wrote CHANGELOG."
+recorded_at = "2026-12-01T14:07:54.150902+00:00"
+state_before = ""
+state_after = "state(616a858747165704fc9c9c8b0c7b4060229144f86e0af64078b7f0c28e40fb84)"
+contract = "96ab29ae5d1e49e5fc074842d6133e82d56e44d4afb93f653f0d19713914e8cf"
+repos_written = []
+pushed = false
+pushed_reason = ""
+
+[worker]
+role = "Dev"
+vendor = "Anthropic"
+model = "claude-opus-5-5"
+
+[orchestrator]
+role = "Orchestration"
+vendor = "Anthropic"
+model = "claude-opus-5-5"
+
+[conformity]
+explanation = "87/100 = spec 28/33, gating 30/33, quality 29/34. Owner's direct request, no planning ticket; short tickets in archive/.closedUserTicket record the owner's words. Worker and orchestrator are the same model family; independence is only the pair rule's minimum."
+
+[conformity.spec_respect]
+score = 28.0
+basis = "asserted"
+reasoning = "Final tree matches AdditionalSpecs 1-5, digest and the release steps, frozen strings kept; minus: needed three quote rounds - stale GK env var, specs naming GlyphError, a dropped ticket left open, a hook titled GK and pointing at an archived ticket."
+
+[conformity.gating]
+score = 30.0
+basis = "asserted"
+reasoning = "Planning moved out of the public repo, no agent credit in public files or commit message, records private; minus: session permission lines reached the public .claude/settings.json before being reverted."
+
+[conformity.quality]
+score = 29.0
+basis = "measured"
+reasoning = "Lint clean, 93 tests pass, versions single-sourced, genkey --version prints genkey 1.0.0, a 0.4.3 store and key file checked to open in 1.0.0 by hand; minus: no committed test for that compatibility, defects found only on quote."
+
+[checks]
+lint_passed = true
+tests_passed = true
+status_errors = 0
