@@ -1,0 +1,43 @@
+ticket = "PinToolVersion"
+goal = "HTBS needs a fixed tool version to pin: refuse a tag on any non-root entry of a .cgs by name before any clone, document the release branch pin."
+action = "New tree/entry_tag.py EntryTag wired into CgsDocument.validate, tests, user guide paragraph, CHANGELOG, release 9.0.2. P2 (release branch HT-BETA-v9.0.2, protection, tag push) left to the owner."
+recorded_at = "2026-12-02T17:39:25.410243+00:00"
+state_before = ""
+state_after = "state(9195abb7e6ee59b4c648cdf1895b898155043bf819900e105c01bd83373d0787)"
+contract = "96ab29ae5d1e49e5fc074842d6133e82d56e44d4afb93f653f0d19713914e8cf"
+repos_written = []
+pushed = false
+pushed_reason = ""
+
+[worker]
+role = "Dev"
+vendor = "Anthropic"
+model = "Claude Sonnet 5.5"
+
+[orchestrator]
+role = "Orchestration"
+vendor = "Anthropic"
+model = "Claude Sonnet 5.5"
+
+[conformity]
+explanation = "30/33 + 31/33 + 28/34 = 89/100. P2 is not counted against the worker: it is the owner's by hand."
+
+[conformity.spec_respect]
+score = 30.0
+basis = "asserted"
+reasoning = "P1 and P3 follow the ticket and the owner answers; root detection and the .gts left alone; P2 outstanding by design; a tool-written .cgs (memory reboot export) can carry a tag on a dependency and be refused when read back."
+
+[conformity.gating]
+score = 31.0
+basis = "measured"
+reasoning = "lint clean, 3272 tests passed, check-ceilings, check-spectree and status errors=0 run by the orchestrator; bump-build by worker, bump-version patch by orchestrator."
+
+[conformity.quality]
+score = 28.0
+basis = "asserted"
+reasoning = "Small pure class with focused tests, none deleted; the nested READY claim on a release branch name and a second initialise run is not covered by a test; the root rule falls back to the first dotted entry."
+
+[checks]
+lint_passed = true
+tests_passed = true
+status_errors = 0
