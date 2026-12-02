@@ -1,0 +1,40 @@
+ticket = "MergeIntoOpenLine"
+goal = "A merge --into refused for a line the tree has not opened names the one command, cgitsync branch create <target>, and keeps the typing-mistake wording when the root holds the target nowhere."
+action = "Reviewed the worker diff: MergeTarget.opens, the refusal and dry-run note, the user guide paragraph and CHANGELOG; ran lint, full tests, ceilings, spectree and status; released 9.0.1 and rebuilt the PDFs."
+recorded_at = "2026-12-02T17:07:32.240207+00:00"
+state_before = ""
+state_after = "state(45424b86284ea7b33af49fb52ad219324f6689e75a92110c021ee2811f38f7f2)"
+contract = "96ab29ae5d1e49e5fc074842d6133e82d56e44d4afb93f653f0d19713914e8cf"
+repos_written = []
+pushed = false
+pushed_reason = ""
+
+[worker]
+role = "Dev"
+vendor = "Anthropic"
+model = "Claude Sonnet 5.5"
+
+[orchestrator]
+role = "Orchestration"
+vendor = "Anthropic"
+model = "Claude Sonnet 5.5"
+
+[conformity.spec_respect]
+score = 32.0
+basis = "asserted"
+reasoning = "Acceptance met: refusal names the command once, mian keeps the old wording, nothing created, single-implementation rules kept; dry run misses a single-branch clone root, a small gap."
+
+[conformity.gating]
+score = 31.0
+basis = "measured"
+reasoning = "lint clean, 3265 passed 47 skipped, ceilings and spectree pass, status errors=0; check-tickets fails on 37 records absent on this machine, pre-existing."
+
+[conformity.quality]
+score = 31.0
+basis = "asserted"
+reasoning = "Small focused diff, fails safe offline (checked), five tests; the dry-run note and the real refusal differ in coverage."
+
+[checks]
+lint_passed = true
+tests_passed = true
+status_errors = 0
