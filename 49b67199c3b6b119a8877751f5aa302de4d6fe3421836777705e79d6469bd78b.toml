@@ -1,0 +1,43 @@
+ticket = "SharedMainBranch"
+goal = "main is shared and never prefixed; a shared repository is on main or project_D, D inherited down the tree; the branch key is removed."
+action = "Orchestrator quoted the worker's rule, tests and docs, re-ran lint, tests, ceilings, spectree and status, bumped 8.18.1 to 9.0.0 and rebuilt the PDFs."
+recorded_at = "2026-12-02T16:21:11.039958+00:00"
+state_before = ""
+state_after = "state(67df28c193d7c3728656db084f85d8f20f58af4c6b294885cd284d2bede71358)"
+contract = "96ab29ae5d1e49e5fc074842d6133e82d56e44d4afb93f653f0d19713914e8cf"
+repos_written = []
+pushed = false
+pushed_reason = ""
+
+[worker]
+role = "Dev"
+vendor = "Anthropic"
+model = "Claude Sonnet 5.5"
+
+[orchestrator]
+role = "Orchestration"
+vendor = "Anthropic"
+model = "Claude Sonnet 5.5"
+
+[conformity]
+explanation = "91 of 100: 30/33 spec respect, 31/33 gating, 30/34 quality."
+
+[conformity.spec_respect]
+score = 30.0
+basis = "asserted"
+reasoning = "Rule composed only in git_branch.py, SD1 to SD3 followed; S5 not in the install report and tutorials not rewritten."
+
+[conformity.gating]
+score = 31.0
+basis = "measured"
+reasoning = "lint, 3255 tests, check-ceilings, check-spectree and status errors=0 all pass; check-tickets fails only on pre-existing missing records."
+
+[conformity.quality]
+score = 30.0
+basis = "asserted"
+reasoning = "Small private helpers, new single-class modules, tests rewritten and added; S5 only in status."
+
+[checks]
+lint_passed = true
+tests_passed = true
+status_errors = 0
