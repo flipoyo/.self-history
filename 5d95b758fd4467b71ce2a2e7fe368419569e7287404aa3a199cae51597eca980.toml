@@ -1,0 +1,43 @@
+ticket = "PairGateOwnerBypass"
+goal = "Let the owner commit past the pair gate with a reason, make the gate say why, make merge into reach the private repositories, make push report truthfully, and see, refuse and take back branch drift."
+action = "Froze F1 to F6, quoted six parallel lanes and then WIRE, judged the owner exception that releases the stored-format change as MINOR 9.1.0, bumped the version and rebuilt the PDFs."
+recorded_at = "2026-12-03T09:43:00.406119+00:00"
+state_before = ""
+state_after = "state(a40eb07a37300f1b56adc2766d0a52606584f13529fd8f93a202eafa8fdee46f)"
+contract = "96ab29ae5d1e49e5fc074842d6133e82d56e44d4afb93f653f0d19713914e8cf"
+repos_written = []
+pushed = false
+pushed_reason = ""
+
+[worker]
+role = "Dev"
+vendor = "Anthropic"
+model = "claude-sonnet-5-5"
+
+[orchestrator]
+role = "Orchestration"
+vendor = "Anthropic"
+model = "claude-sonnet-5-5"
+
+[conformity]
+explanation = "Release level MINOR 9.1.0 is an owner exception (2026-12-03) to the rule that a snapshot an older tool refuses is MAJOR."
+
+[conformity.spec_respect]
+score = 30.0
+basis = "asserted"
+reasoning = "Frozen interfaces held; deviations (gate_finding, merge_left_behind, snapshot_schema, annotate) judged and written into the spec."
+
+[conformity.gating]
+score = 31.0
+basis = "asserted"
+reasoning = "Nothing outside the Operating Space; docs and spec edits kept to their repositories; only the owner approved ceilings raised."
+
+[conformity.quality]
+score = 29.0
+basis = "asserted"
+reasoning = "All lanes passed after rebase and fixes; the memory-branch drift case was not proven end to end, and the MINOR release is an owner exception to the MAJOR rule for a snapshot an older tool refuses."
+
+[checks]
+lint_passed = true
+tests_passed = true
+status_errors = 0
