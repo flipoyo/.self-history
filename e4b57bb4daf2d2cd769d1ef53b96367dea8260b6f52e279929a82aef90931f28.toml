@@ -1,0 +1,43 @@
+ticket = "HumanOverride"
+goal = "Rename the pair-gate bypass to commit --human, with an optional reason whose default is one constant, and remove --owner-override."
+action = "Froze the interface in AdditionalSpecs, quoted the HUMAN lane and the merged whole, judged MINOR 9.2.0 by a second owner exception, bumped the version and rebuilt the PDFs."
+recorded_at = "2026-12-03T12:33:42.861394+00:00"
+state_before = ""
+state_after = "state(fd788e44fd95647eda1f352ec2685c433797bc18fc720b1747a9aed879c9dc36)"
+contract = "96ab29ae5d1e49e5fc074842d6133e82d56e44d4afb93f653f0d19713914e8cf"
+repos_written = []
+pushed = false
+pushed_reason = ""
+
+[worker]
+role = "Dev"
+vendor = "Anthropic"
+model = "claude-sonnet-5-5"
+
+[orchestrator]
+role = "Orchestration"
+vendor = "Anthropic"
+model = "claude-sonnet-5-5"
+
+[conformity]
+explanation = "Release level MINOR 9.2.0 is a second owner exception (2026-12-03) to the rule that a removed documented flag is MAJOR."
+
+[conformity.spec_respect]
+score = 31.0
+basis = "asserted"
+reasoning = "Every frozen name, text and key matches; one deviation, human= passed only when set, accepted."
+
+[conformity.gating]
+score = 31.0
+basis = "asserted"
+reasoning = "Gate refusal never names the flag; the override skips only the gate; ceilings untouched."
+
+[conformity.quality]
+score = 30.0
+basis = "asserted"
+reasoning = "Tests cover default, typed, blank, removed flag and help; lint, ceilings, spectree clean; CHANGELOG written by the orchestrator."
+
+[checks]
+lint_passed = true
+tests_passed = true
+status_errors = 0
