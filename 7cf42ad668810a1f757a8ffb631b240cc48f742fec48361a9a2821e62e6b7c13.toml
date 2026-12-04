@@ -1,0 +1,42 @@
+ticket = "CommitIntegrity"
+goal = "CommitIntegrity merged whole: commit, add and release freeze refuse a repository nested in another that no .gitmodules declares; status warns."
+action = "Merged both lanes, ran the full suite, bumped 9.2.0 to 9.3.0 (MINOR, owner CD4), rebuilt the PDFs; CHANGELOG and user guide by the lead."
+recorded_at = "2026-12-04T15:49:22.526436+00:00"
+state_before = ""
+state_after = "state(818c66b5f32b5ad8007c580ecb18c637f541831872d466477f3f5bf8601437e6)"
+contract = "96ab29ae5d1e49e5fc074842d6133e82d56e44d4afb93f653f0d19713914e8cf"
+repos_written = []
+pushed = false
+pushed_reason = ""
+
+[worker]
+role = "Dev"
+vendor = "Anthropic"
+model = "claude-sonnet-5-5"
+
+[orchestrator]
+role = "Orchestration"
+vendor = "Anthropic"
+model = "claude-sonnet-5-5"
+
+[conformity]
+explanation = "Conformity 99/100 (33/33 + 33/33 + 33/34). Full suite: 6 failed, 3381 passed; The 6 failures of tests/integration/test_merge_command.py (3) and test_merge_strategy.py (3) fail identically on unmodified HT-BETA 6862398 and are not caused by this ticket."
+
+[conformity.spec_respect]
+score = 33.0
+basis = "measured"
+reasoning = "Every step of the ticket and every owner decision CD1-CD4 and the three post-W1 decisions are in the code and the spec."
+
+[conformity.gating]
+score = 33.0
+basis = "measured"
+reasoning = "Lint, check-ceilings, check-oo, check-spectree and tree_integrity clean; status errors=0; full suite 3381 passed."
+
+[conformity.quality]
+score = 33.0
+basis = "measured"
+reasoning = "One lane brief was stale and had to be redone; the interface was amended once after W1 by owner decision."
+
+[checks]
+lint_passed = true
+status_errors = 0
