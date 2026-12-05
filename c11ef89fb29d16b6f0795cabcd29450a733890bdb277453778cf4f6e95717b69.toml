@@ -1,0 +1,42 @@
+ticket = "TagPin"
+goal = "A tag on a .cgs entry pins it: installs, survives checkout, is adopted when it runs the install, and the .gts records it by tag and commit. TagPin merged whole: T1 to T6 across five lanes."
+action = "Froze F1 to F6 in AdditionalSpecs, re-froze F1 on pinned_tag after CHECKOUT's finding, quoted every lane twice, ran the full suite on the merge (6 failed, 3433 passed), bumped 9.3.0 to 9.4.0 (MINOR, owner TD1, third exception), rebuilt the PDFs."
+recorded_at = "2026-12-04T20:06:53.652088+00:00"
+state_before = ""
+state_after = "state(56262ecf7f0b6caa09274554be3c0c016a1ce74cc74f4a15aac31c6106b630c3)"
+contract = "96ab29ae5d1e49e5fc074842d6133e82d56e44d4afb93f653f0d19713914e8cf"
+repos_written = []
+pushed = false
+pushed_reason = ""
+
+[worker]
+role = "Dev"
+vendor = "Anthropic"
+model = "claude-sonnet-5-5"
+
+[orchestrator]
+role = "Orchestration"
+vendor = "Anthropic"
+model = "claude-sonnet-5-5"
+
+[conformity]
+explanation = "Conformity 96/100 (31/33 + 33/33 + 32/34). Full suite: 6 failed, 3433 passed. The frozen F1 was wrong and PUBLISHED, RUNNING and STATE each needed a rework after the first quote, which lowers the lane scores. The 6 failures of tests/integration/test_merge_command.py (3) and test_merge_strategy.py (3) fail identically on unmodified HT-BETA 458752e and are not caused by this ticket."
+
+[conformity.spec_respect]
+score = 31.0
+basis = "asserted"
+reasoning = "The first F1 was wrong (a release load wrote a tag target into every entry) and had to be re-frozen; every other frozen interface held."
+
+[conformity.gating]
+score = 33.0
+basis = "measured"
+reasoning = "No private path or ticket in a public place; check-spectree, check-tickets and tree_integrity are clean; the worker stayed inside its owned files."
+
+[conformity.quality]
+score = 32.0
+basis = "asserted"
+reasoning = "Full suite, lint, check-ceilings, check-oo, check-spectree, check-tickets, status errors=0 and tree_integrity all clean; HTBS's real htbs-dev-beta.cgs bootstrap, a git fetch off the pin and a second initialise on a tagged entry have no test."
+
+[checks]
+lint_passed = true
+status_errors = 0

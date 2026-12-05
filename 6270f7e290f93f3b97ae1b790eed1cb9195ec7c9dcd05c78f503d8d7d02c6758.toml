@@ -1,0 +1,42 @@
+ticket = "TagPin"
+goal = "A tag on a .cgs entry pins it: installs, survives checkout, is adopted when it runs the install, and the .gts records it by tag and commit. Lane RUNNING (T4): a tool checked out on its tag is READY."
+action = "RunningInstall._record compares the commit the tag peels to with HEAD when the entry is pinned; needed a rework after the first quote."
+recorded_at = "2026-12-04T20:06:52.046138+00:00"
+state_before = ""
+state_after = "state(56262ecf7f0b6caa09274554be3c0c016a1ce74cc74f4a15aac31c6106b630c3)"
+contract = "96ab29ae5d1e49e5fc074842d6133e82d56e44d4afb93f653f0d19713914e8cf"
+repos_written = []
+pushed = false
+pushed_reason = ""
+
+[worker]
+role = "Dev"
+vendor = "Anthropic"
+model = "claude-sonnet-5-5"
+
+[orchestrator]
+role = "Orchestration"
+vendor = "Anthropic"
+model = "claude-sonnet-5-5"
+
+[conformity]
+explanation = "Conformity 94/100 (30/33 + 33/33 + 31/34). Reworked once after the first quote. The 6 failures of tests/integration/test_merge_command.py (3) and test_merge_strategy.py (3) fail identically on unmodified HT-BETA 458752e and are not caused by this ticket."
+
+[conformity.spec_respect]
+score = 30.0
+basis = "asserted"
+reasoning = "Followed F5 in behaviour, but read target_ref_name instead of pinned_tag and wrote its unit tests against the old predicate."
+
+[conformity.gating]
+score = 33.0
+basis = "measured"
+reasoning = "No private path or ticket in a public place; check-spectree, check-tickets and tree_integrity are clean; the worker stayed inside its owned files."
+
+[conformity.quality]
+score = 31.0
+basis = "asserted"
+reasoning = "Four unit tests failed after the merge (fake entries without pinned_tag) until the rework; the integration test needed a throwaway property patch, removed at the merge."
+
+[checks]
+lint_passed = true
+status_errors = 0

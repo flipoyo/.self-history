@@ -1,0 +1,42 @@
+ticket = "TagPin"
+goal = "A tag on a .cgs entry pins it: installs, survives checkout, is adopted when it runs the install, and the .gts records it by tag and commit. Lane PUBLISHED (T1, T2): a commit held by a pushed tag counts as published; a tagged entry is not re-aimed."
+action = "Added RemoteTags (git_repo/remote_tags.py), passed it to rev-list in local_only_commit_count (git_runner.py 1989 lines) and skipped pinned entries in _reaim_parents; needed a rework after the first quote."
+recorded_at = "2026-12-04T20:06:51.516321+00:00"
+state_before = ""
+state_after = "state(56262ecf7f0b6caa09274554be3c0c016a1ce74cc74f4a15aac31c6106b630c3)"
+contract = "96ab29ae5d1e49e5fc074842d6133e82d56e44d4afb93f653f0d19713914e8cf"
+repos_written = []
+pushed = false
+pushed_reason = ""
+
+[worker]
+role = "Dev"
+vendor = "Anthropic"
+model = "claude-sonnet-5-5"
+
+[orchestrator]
+role = "Orchestration"
+vendor = "Anthropic"
+model = "claude-sonnet-5-5"
+
+[conformity]
+explanation = "Conformity 94/100 (30/33 + 33/33 + 31/34). Reworked once after the first quote (ceiling ratchet, stale test). The 6 failures of tests/integration/test_merge_command.py (3) and test_merge_strategy.py (3) fail identically on unmodified HT-BETA 458752e and are not caused by this ticket."
+
+[conformity.spec_respect]
+score = 30.0
+basis = "asserted"
+reasoning = "Followed F4 and F5, but its integration test used the old target-based predicate and failed after the merge."
+
+[conformity.gating]
+score = 33.0
+basis = "measured"
+reasoning = "No private path or ticket in a public place; check-spectree, check-tickets and tree_integrity are clean; the worker stayed inside its owned files."
+
+[conformity.quality]
+score = 31.0
+basis = "asserted"
+reasoning = "The installer import was split over six lines and broke the loc ratchet (753 to 758) until the second pass; the stale test was fixed in the rework."
+
+[checks]
+lint_passed = true
+status_errors = 0

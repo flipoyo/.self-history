@@ -1,0 +1,42 @@
+ticket = "TagPin"
+goal = "A tag on a .cgs entry pins it: installs, survives checkout, is adopted when it runs the install, and the .gts records it by tag and commit. Lane CHECKOUT (T3): the one predicate targets_tag and the branch resolution that keeps a pinned tag."
+action = "Added targets_tag and the tag branch of resolve_propagated_ref in git_branch.py and git_tree_branch.py with unit tests; found that the frozen F1 could not tell a declared tag from one a release load wrote, and rewrote the predicate on pinned_tag after the orchestrator re-froze it."
+recorded_at = "2026-12-04T20:06:38.349762+00:00"
+state_before = ""
+state_after = "state(56262ecf7f0b6caa09274554be3c0c016a1ce74cc74f4a15aac31c6106b630c3)"
+contract = "96ab29ae5d1e49e5fc074842d6133e82d56e44d4afb93f653f0d19713914e8cf"
+repos_written = []
+pushed = false
+pushed_reason = ""
+
+[worker]
+role = "Dev"
+vendor = "Anthropic"
+model = "claude-sonnet-5-5"
+
+[orchestrator]
+role = "Orchestration"
+vendor = "Anthropic"
+model = "claude-sonnet-5-5"
+
+[conformity]
+explanation = "99"
+
+[conformity.spec_respect]
+score = 31.0
+basis = "asserted"
+reasoning = "Followed F1 to the letter, then had to rework it after the orchestrator re-froze F1 on pinned_tag; the defect was in the frozen interface, the cost is the rework."
+
+[conformity.gating]
+score = 33.0
+basis = "measured"
+reasoning = "No private path or ticket in a public place; check-spectree, check-tickets and tree_integrity are clean; the worker stayed inside its owned files."
+
+[conformity.quality]
+score = 34.0
+basis = "asserted"
+reasoning = "Small, tested, within the approved ceiling figures; only lane to bump the build."
+
+[checks]
+lint_passed = true
+status_errors = 0

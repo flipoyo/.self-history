@@ -1,0 +1,42 @@
+ticket = "TagPin"
+goal = "A tag on a .cgs entry pins it: installs, survives checkout, is adopted when it runs the install, and the .gts records it by tag and commit. Lane STATE (T6, inherited tag): the .gts records a pinned entry by tag and commit, schema 1.3, a nested project inherits the tag."
+action = "Added WorkingRepo.pinned_tag, the registry read and write, schema 1.3, recursive inheritance in discovery, the refusal of a library without the tag, and the skips in branch, merge, push, preflight and branch_drift; needed a rework after the first quote."
+recorded_at = "2026-12-04T20:06:52.578112+00:00"
+state_before = ""
+state_after = "state(56262ecf7f0b6caa09274554be3c0c016a1ce74cc74f4a15aac31c6106b630c3)"
+contract = "96ab29ae5d1e49e5fc074842d6133e82d56e44d4afb93f653f0d19713914e8cf"
+repos_written = []
+pushed = false
+pushed_reason = ""
+
+[worker]
+role = "Dev"
+vendor = "Anthropic"
+model = "claude-sonnet-5-5"
+
+[orchestrator]
+role = "Orchestration"
+vendor = "Anthropic"
+model = "claude-sonnet-5-5"
+
+[conformity]
+explanation = "Conformity 93/100 (29/33 + 33/33 + 31/34). Reworked once after the first quote (the root pin, decided by the owner). The 6 failures of tests/integration/test_merge_command.py (3) and test_merge_strategy.py (3) fail identically on unmodified HT-BETA 458752e and are not caused by this ticket."
+
+[conformity.spec_respect]
+score = 29.0
+basis = "asserted"
+reasoning = "Followed F2 and F3 to the letter, but pinned the root entry of the top-level .cgs, which the ticket and the user guide say keeps moving; the owner then decided a root tag is not a pin."
+
+[conformity.gating]
+score = 33.0
+basis = "measured"
+reasoning = "No private path or ticket in a public place; check-spectree, check-tickets and tree_integrity are clean; the worker stayed inside its owned files."
+
+[conformity.quality]
+score = 31.0
+basis = "asserted"
+reasoning = "Largest lane, within the approved ceilings; the root pin had no test until the rework."
+
+[checks]
+lint_passed = true
+status_errors = 0
