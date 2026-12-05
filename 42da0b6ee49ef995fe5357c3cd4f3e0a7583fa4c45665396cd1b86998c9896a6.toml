@@ -1,0 +1,42 @@
+ticket = "MerkleRelease"
+goal = "MerkleRelease merged whole: a release tag linked to its MerkleRoot, load and pin checked, the .gts recording pinned_root in schema 1.4."
+action = "Froze MerkleCore.md and the interfaces in wave 0 with nine amendments to the plan, quoted three lanes (five quotes in all), checked the merged tree against the eight steps, ran status errors=0 and the integrity guard in four repositories, recorded the fourth owner exception in Versioning.md and bumped 9.4.0 to 9.5.0 (MINOR, owner MR8), rebuilt the PDFs. One test is still missing: the root a freeze writes equals OperatingSpace.release_root for a tree holding a nested pin root."
+recorded_at = "2026-12-05T13:36:40.572427+00:00"
+state_before = ""
+state_after = "state(2f46748c55fea88cbf60235e285a5ba65e49c2c76b9e2e0c06778a1516463645)"
+contract = "96ab29ae5d1e49e5fc074842d6133e82d56e44d4afb93f653f0d19713914e8cf"
+repos_written = []
+pushed = false
+pushed_reason = ""
+
+[worker]
+role = "Dev"
+vendor = "Anthropic"
+model = "claude-sonnet-5-5"
+
+[orchestrator]
+role = "Orchestration"
+vendor = "Anthropic"
+model = "claude-sonnet-5-5"
+
+[conformity]
+explanation = "Conformity 95/100 (31/33 + 33/33 + 31/34). Full suite by the lead: only the 6 known merge-strategy failures, which fail identically on 277f283."
+
+[conformity.spec_respect]
+score = 31.0
+basis = "asserted"
+reasoning = "interfaces frozen exactly and held by all lanes; the plan needed nine amendments found only by reading the code"
+
+[conformity.gating]
+score = 33.0
+basis = "measured"
+reasoning = "no lane touched a file outside its table; tree_integrity clean in root, docs, .dev and .localSpec"
+
+[conformity.quality]
+score = 31.0
+basis = "asserted"
+reasoning = "two lane defects caught and fixed; the merged-whole nested-pin equality test is still a gap"
+
+[checks]
+lint_passed = true
+status_errors = 0

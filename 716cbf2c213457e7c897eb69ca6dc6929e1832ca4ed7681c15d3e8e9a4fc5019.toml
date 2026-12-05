@@ -1,0 +1,42 @@
+ticket = "MerkleRelease"
+goal = "MerkleRelease lane PIN: a pinned project is verified against its release root after the clone, the .gts records pinned_root in schema 1.4."
+action = "Quoted PIN twice. First quote passed with two non-blocking defects: D1, live rows built once so a pin inside a pin was falsely refused, and D2, the private filter used the own flag instead of the effective one. Both fixed with real-Git and unit tests, second quote passed."
+recorded_at = "2026-12-05T13:36:39.950601+00:00"
+state_before = ""
+state_after = "state(2f46748c55fea88cbf60235e285a5ba65e49c2c76b9e2e0c06778a1516463645)"
+contract = "96ab29ae5d1e49e5fc074842d6133e82d56e44d4afb93f653f0d19713914e8cf"
+repos_written = []
+pushed = false
+pushed_reason = ""
+
+[worker]
+role = "Dev"
+vendor = "Anthropic"
+model = "claude-sonnet-5-5"
+
+[orchestrator]
+role = "Orchestration"
+vendor = "Anthropic"
+model = "claude-sonnet-5-5"
+
+[conformity]
+explanation = "Conformity 93/100 (30/33 + 33/33 + 30/34). D1 and D2 were fixed after the first quote."
+
+[conformity.spec_respect]
+score = 30.0
+basis = "asserted"
+reasoning = "all five texts exact and the recorded root decisive, but nested pin roots and effective privacy were missed"
+
+[conformity.gating]
+score = 33.0
+basis = "measured"
+reasoning = "running_install.py, discovery_commands.py, release_commands.py, git_runner.py and repo_leaf untouched"
+
+[conformity.quality]
+score = 30.0
+basis = "asserted"
+reasoning = "two defects found in the quote, both small and now covered by tests; pin_verifier.py kept to one class"
+
+[checks]
+lint_passed = true
+status_errors = 0

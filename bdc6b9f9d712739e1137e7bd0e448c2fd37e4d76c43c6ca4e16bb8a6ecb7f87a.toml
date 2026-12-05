@@ -1,0 +1,42 @@
+ticket = "MerkleRelease"
+goal = "MerkleRelease lane ROOT: the release root hash, OperatingSpace.release_root, ReleaseLink and WorkingRepo.pinned_root, with golden vectors."
+action = "Quoted ROOT against MerkleCore sections 3 to 5: every signature and text exact, six golden vectors recomputed independently and equal, no existing digest moved. Passed at the first quote."
+recorded_at = "2026-12-05T13:36:38.792093+00:00"
+state_before = ""
+state_after = "state(2f46748c55fea88cbf60235e285a5ba65e49c2c76b9e2e0c06778a1516463645)"
+contract = "96ab29ae5d1e49e5fc074842d6133e82d56e44d4afb93f653f0d19713914e8cf"
+repos_written = []
+pushed = false
+pushed_reason = ""
+
+[worker]
+role = "Dev"
+vendor = "Anthropic"
+model = "claude-sonnet-5-5"
+
+[orchestrator]
+role = "Orchestration"
+vendor = "Anthropic"
+model = "claude-sonnet-5-5"
+
+[conformity]
+explanation = "Conformity 98/100 (32/33 + 33/33 + 33/34). No blocking defect at the first quote."
+
+[conformity.spec_respect]
+score = 32.0
+basis = "asserted"
+reasoning = "every frozen signature, tuple shape and text implemented exactly; only nits on non-str inputs"
+
+[conformity.gating]
+score = 33.0
+basis = "measured"
+reasoning = "no public or private boundary touched; ring 0 held, merkle imports nothing, release_link imports merkle only"
+
+[conformity.quality]
+score = 33.0
+basis = "asserted"
+reasoning = "vectors recomputed independently and equal; tests cover each problems line and the nested collapse"
+
+[checks]
+lint_passed = true
+status_errors = 0

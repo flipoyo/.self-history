@@ -1,0 +1,42 @@
+ticket = "MerkleRelease"
+goal = "MerkleRelease lane FREEZE: release freeze writes the root in the tag body, release load checks it before and after, release list shows it."
+action = "Quoted FREEZE twice. First quote: one blocking defect B1, the after check judged repositories the release does not list and raised an error after a valid load. The worker filtered the live rows to listed paths and existing directories, added a real-Git test that fails without the filter. Second quote passed."
+recorded_at = "2026-12-05T13:36:39.378535+00:00"
+state_before = ""
+state_after = "state(2f46748c55fea88cbf60235e285a5ba65e49c2c76b9e2e0c06778a1516463645)"
+contract = "96ab29ae5d1e49e5fc074842d6133e82d56e44d4afb93f653f0d19713914e8cf"
+repos_written = []
+pushed = false
+pushed_reason = ""
+
+[worker]
+role = "Dev"
+vendor = "Anthropic"
+model = "claude-sonnet-5-5"
+
+[orchestrator]
+role = "Orchestration"
+vendor = "Anthropic"
+model = "claude-sonnet-5-5"
+
+[conformity]
+explanation = "Conformity 92/100 (30/33 + 33/33 + 29/34). B1 cost spec respect and quality."
+
+[conformity.spec_respect]
+score = 30.0
+basis = "asserted"
+reasoning = "texts exact and the root computed from the document written, but the after check broke the load of an older release"
+
+[conformity.gating]
+score = 33.0
+basis = "measured"
+reasoning = "push.py, git_runner.py and every file outside the lane untouched; no new GitRunner method"
+
+[conformity.quality]
+score = 29.0
+basis = "asserted"
+reasoning = "a real false alarm shipped in the first version, caught by the quote and fixed with a test"
+
+[checks]
+lint_passed = true
+status_errors = 0
