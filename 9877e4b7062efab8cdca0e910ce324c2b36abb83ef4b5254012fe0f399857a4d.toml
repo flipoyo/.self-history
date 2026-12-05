@@ -1,0 +1,42 @@
+ticket = "SharedMainFollowUps REPORT lane"
+goal = "The end of initialise, bootstrap, pull and release load names an old project branch main lacks."
+action = "Quoted the REPORT lane: cli/old_main_notice.py modelled on encryption_notice, one call line in cli/_shared.py, five integration tests; found the printing place in wave 0 (not installer.py, which prints nothing)."
+recorded_at = "2026-12-05T14:21:04.414231+00:00"
+state_before = ""
+state_after = "state(63de99001658f154b7b2909167d2e84a667c29cec8354e7ea47a485177ca8e78)"
+contract = "96ab29ae5d1e49e5fc074842d6133e82d56e44d4afb93f653f0d19713914e8cf"
+repos_written = []
+pushed = false
+pushed_reason = ""
+
+[worker]
+role = "Dev"
+vendor = "Anthropic"
+model = "claude-sonnet-5-5"
+
+[orchestrator]
+role = "Orchestration"
+vendor = "Anthropic"
+model = "claude-sonnet-5-5"
+
+[conformity]
+explanation = "Conformity 97/100 (32/33 + 33/33 + 32/34)."
+
+[conformity.spec_respect]
+score = 32.0
+basis = "asserted"
+reasoning = "same guard and stream as the other closing notices; nothing renamed, merged, deleted or pushed"
+
+[conformity.gating]
+score = 33.0
+basis = "measured"
+reasoning = "lane touched only its three files; ceiling grew by the one approved line; ruff clean"
+
+[conformity.quality]
+score = 32.0
+basis = "asserted"
+reasoning = "five tests incl. real _run_with_logging wiring; no real-CLI end to end test, judged not needed"
+
+[checks]
+lint_passed = true
+status_errors = 0

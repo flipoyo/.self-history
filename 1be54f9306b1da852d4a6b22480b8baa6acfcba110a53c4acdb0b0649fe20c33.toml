@@ -1,0 +1,42 @@
+ticket = "SharedMainFollowUps TEXT lane"
+goal = "Tutorials 3 and 5 teach 9.0.0 branch rule and show a pinned dependency."
+action = "Quoted the TEXT lane: the library on project_branch or its own main, the cawaqs README quote called its scripts own convention, the F3 pin passage after the read-only nested_config passage, consistent with MerkleCore."
+recorded_at = "2026-12-05T14:21:04.944489+00:00"
+state_before = ""
+state_after = "state(63de99001658f154b7b2909167d2e84a667c29cec8354e7ea47a485177ca8e78)"
+contract = "96ab29ae5d1e49e5fc074842d6133e82d56e44d4afb93f653f0d19713914e8cf"
+repos_written = []
+pushed = false
+pushed_reason = ""
+
+[worker]
+role = "Editing"
+vendor = "Anthropic"
+model = "claude-sonnet-5-5"
+
+[orchestrator]
+role = "Orchestration"
+vendor = "Anthropic"
+model = "claude-sonnet-5-5"
+
+[conformity]
+explanation = "Conformity 96/100 (32/33 + 33/33 + 31/34)."
+
+[conformity.spec_respect]
+score = 32.0
+basis = "asserted"
+reasoning = "rule and pin text agree with the user guide contract and MerkleCore 3.4"
+
+[conformity.gating]
+score = 33.0
+basis = "measured"
+reasoning = "only two tutorials changed; fences and headings intact; acceptance grep clean"
+
+[conformity.quality]
+score = 31.0
+basis = "asserted"
+reasoning = "one long rewrapped line and the private-tell line at 106 left slightly ambiguous"
+
+[checks]
+lint_passed = true
+status_errors = 0

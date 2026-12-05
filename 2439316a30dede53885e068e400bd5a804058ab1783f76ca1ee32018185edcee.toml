@@ -1,0 +1,42 @@
+ticket = "SharedMainFollowUps"
+goal = "SharedMainFollowUps merged whole: the closing report names an old project branch, the tutorials and docs teach 9.0.0 rule and a pinned dependency."
+action = "Wave 0 found the real printing place (cli/_shared.py, not installer.py) and amended the plan; quoted both lanes and the merged whole; acceptance grep clean in docs/Text, examples, tests/fixtures, tutorials; status errors=0; integrity clean in four repositories; no stored format changed so PATCH; bumped 9.5.0 to 9.5.1, wrote the CHANGELOG, rebuilt the PDFs."
+recorded_at = "2026-12-05T14:21:13.470589+00:00"
+state_before = ""
+state_after = "state(63de99001658f154b7b2909167d2e84a667c29cec8354e7ea47a485177ca8e78)"
+contract = "96ab29ae5d1e49e5fc074842d6133e82d56e44d4afb93f653f0d19713914e8cf"
+repos_written = []
+pushed = false
+pushed_reason = ""
+
+[worker]
+role = "Dev"
+vendor = "Anthropic"
+model = "claude-sonnet-5-5"
+
+[orchestrator]
+role = "Orchestration"
+vendor = "Anthropic"
+model = "claude-sonnet-5-5"
+
+[conformity]
+explanation = "Conformity 97/100 (32/33 + 33/33 + 32/34). Full suite by the lead: only the 6 known merge-strategy failures."
+
+[conformity.spec_respect]
+score = 32.0
+basis = "asserted"
+reasoning = "plan amended after reading the code; lanes held their tables"
+
+[conformity.gating]
+score = 33.0
+basis = "measured"
+reasoning = "lint, ceilings, spectree, tests (only the 6 known failures), status and integrity all clean"
+
+[conformity.quality]
+score = 32.0
+basis = "asserted"
+reasoning = "no real-CLI end to end test; one ceiling raise by one line, owner-approved"
+
+[checks]
+lint_passed = true
+status_errors = 0
