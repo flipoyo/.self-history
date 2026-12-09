@@ -1,0 +1,43 @@
+ticket = "ParentScaleBranch"
+goal = "A nested read-only Parent is named at its own scale, recorded by commit, reported, never written"
+action = "Merged lanes RULE, RECORD, REPORT quoted against the eight steps; released MINOR 9.6.0 by the owner fifth exception"
+recorded_at = "2026-12-09T14:38:50.396923+00:00"
+state_before = ""
+state_after = "state(3f82c96cb67f1654e4c0a541358ab1ecac2abd9ff3801e6dc792592308d4db04)"
+contract = "96ab29ae5d1e49e5fc074842d6133e82d56e44d4afb93f653f0d19713914e8cf"
+repos_written = []
+pushed = false
+pushed_reason = ""
+
+[worker]
+role = "Dev"
+vendor = "vendor-name"
+model = "model-name"
+
+[orchestrator]
+role = "Orchestration"
+vendor = "vendor-name"
+model = "model-name"
+
+[conformity]
+explanation = "31 + 33 + 31 = 95 out of 100"
+
+[conformity.spec_respect]
+score = 31.0
+basis = "asserted"
+reasoning = "Frozen section followed, no decision changed, ceilings raised only with owner approval"
+
+[conformity.gating]
+score = 33.0
+basis = "asserted"
+reasoning = "Record stays in private self-history, nothing pushed, no ticket in a public repository"
+
+[conformity.quality]
+score = 31.0
+basis = "asserted"
+reasoning = "Lint, ceilings, oo, spectree and 35 new tests pass; the HTBS copy run could not be done here, covered by fixture tests; 6 known merge failures predate"
+
+[checks]
+lint_passed = true
+tests_passed = true
+status_errors = 0
