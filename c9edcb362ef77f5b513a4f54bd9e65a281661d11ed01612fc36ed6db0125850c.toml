@@ -1,0 +1,41 @@
+ticket = "Molo1FirstDemo"
+goal = "Clean the roadmap TowardsHTBS and re-sequence it MOLO1 first, towards the twin split across MOLO1 and HTB1 shown on 2027-01-06 (gate GD), from the owner answers D1 to D9"
+action = "Three waves of lanes: LR roadmap, LT and LD adminSys tickets, LM xos alias HTAS and standing agreement; then three merge requests moved 1-1, 0-3 and 0-5 into hosted ht-synthcase-1 and planned them for DEV1"
+recorded_at = "2026-12-18T13:59:55.750746+00:00"
+state_before = ""
+state_after = "state(08c42b3b6c4a96a06def20d75580ff691eb98ae1f931112d6431d40d8bc9318f)"
+contract = "96ab29ae5d1e49e5fc074842d6133e82d56e44d4afb93f653f0d19713914e8cf"
+repos_written = []
+pushed = true
+pushed_reason = "adminSys planning 25eba8c after wave 2, on the owner word given at implement"
+
+[worker]
+role = "Dev"
+vendor = "Anthropic"
+model = "claude-opus-5-5"
+
+[orchestrator]
+role = "Orchestration"
+vendor = "Anthropic"
+model = "claude-opus-5-5"
+
+[conformity]
+explanation = "90/100: spec respect 29/33, gating 31/33, quality 30/34; no blocking defect left at the final quote of wave 3; MetaDevSpace 0.4.0 minor for the xos mapping"
+
+[conformity.spec_respect]
+score = 29.0
+basis = "asserted"
+reasoning = "Frozen interfaces and owner answers followed in the end, but three re-quotes were needed: places wording, a plan splitting one file across two lanes, C1 undated"
+
+[conformity.gating]
+score = 31.0
+basis = "measured"
+reasoning = "tree_integrity clean in every repository touched, agentic check clean, status errors=0, members untouched on HT-BETA; xos.py alias defect introduced by the run, caught and fixed before release"
+
+[conformity.quality]
+score = 30.0
+basis = "asserted"
+reasoning = "Plans consistent across roadmap, tickets and hosted plans with open items kept open; several wording slips fixed only on re-quote, and archived adminSys plans keep links to the transferred dependency tickets"
+
+[checks]
+status_errors = 0
