@@ -1,0 +1,43 @@
+ticket = "LocalVariables"
+goal = "A .cgs declares local variables such as DATA and places a repository below one; each install gives them a value with cgitsync mount, CGSDATA or NAME=PATH, with one recipe and one State on every host."
+action = "Added tree/local_variables.py, the .gts table, the mount command, client variables=, outside-place confirmation and tutorial 09; released as 9.7.0 after three rounds of quoted defects."
+recorded_at = "2026-12-22T18:42:13.133503+00:00"
+state_before = ""
+state_after = "state(5f7336ed8115c2122507c33183f572a73c1d748f0539bf4dacb7acd0a7bc2761)"
+contract = "96ab29ae5d1e49e5fc074842d6133e82d56e44d4afb93f653f0d19713914e8cf"
+repos_written = []
+pushed = false
+pushed_reason = ""
+
+[worker]
+role = "Dev"
+vendor = "vendor-name"
+model = "model-name"
+
+[orchestrator]
+role = "Orchestration"
+vendor = "vendor-name"
+model = "model-name"
+
+[conformity]
+explanation = "31 + 33 + 30 = 94 out of 100."
+
+[conformity.spec_respect]
+score = 31.0
+basis = "asserted"
+reasoning = "Frozen L0-L8 and every owner answer followed; six limits documented in L9, none against the spec."
+
+[conformity.gating]
+score = 33.0
+basis = "asserted"
+reasoning = "The mount file is 0600, ignored and in no State or hash; a tree without variables keeps the 9.6.0 State hash byte for byte."
+
+[conformity.quality]
+score = 30.0
+basis = "asserted"
+reasoning = "Full suite green except the six merge failures that also fail on 28a271e; round-one stale base, mount without a .cgs and tutorial errors were caught by the quote and fixed."
+
+[checks]
+lint_passed = true
+tests_passed = true
+status_errors = 0
